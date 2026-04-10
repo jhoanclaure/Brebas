@@ -1,0 +1,25 @@
+Se generamos en package.json
+C:\Users\user\Desktop\Brebas>npm init -y
+Wrote to C:\Users\user\Desktop\Brebas\package.json:
+
+{
+  "name": "brebas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
+En el visual studio code instalamos:
+● ESLint, para estandares de codificacion
+● Prettier, para formato de codigo automatico (code style)
+● SonarQube, como revisor de Clean Code
+● Jest, para ejecutar pruebas TDD
+● Error Lens, para resaltar errores
+● Git Lens, Para trazabilidad en git
+● Docker extension, para gestión de contenedores
